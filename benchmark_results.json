@@ -1,0 +1,130 @@
+{
+  "summary": {
+    "total": 6564294,
+    "supplier_count": 23,
+    "category_count": 10,
+    "supplier_hhi": 0.053643,
+    "primary_hhi": 0.26436,
+    "facilities": [
+      {
+        "id": "F02",
+        "region": "South",
+        "prob": 0.083,
+        "supplier_count": 8,
+        "exposure": 2797780,
+        "share": 0.426212
+      },
+      {
+        "id": "F12",
+        "region": "North",
+        "prob": 0.086,
+        "supplier_count": 8,
+        "exposure": 1930975,
+        "share": 0.294163
+      },
+      {
+        "id": "F07",
+        "region": "West",
+        "prob": 0.086,
+        "supplier_count": 5,
+        "exposure": 1483499,
+        "share": 0.225995
+      },
+      {
+        "id": "F10",
+        "region": "West",
+        "prob": 0.084,
+        "supplier_count": 5,
+        "exposure": 1315493,
+        "share": 0.200401
+      },
+      {
+        "id": "F01",
+        "region": "West",
+        "prob": 0.046,
+        "supplier_count": 5,
+        "exposure": 1289295,
+        "share": 0.19641
+      },
+      {
+        "id": "F03",
+        "region": "North",
+        "prob": 0.108,
+        "supplier_count": 4,
+        "exposure": 1075548,
+        "share": 0.163848
+      },
+      {
+        "id": "F09",
+        "region": "North",
+        "prob": 0.097,
+        "supplier_count": 3,
+        "exposure": 1048408,
+        "share": 0.159714
+      },
+      {
+        "id": "F04",
+        "region": "West",
+        "prob": 0.064,
+        "supplier_count": 2,
+        "exposure": 709939,
+        "share": 0.108152
+      },
+      {
+        "id": "F08",
+        "region": "South",
+        "prob": 0.048,
+        "supplier_count": 1,
+        "exposure": 472344,
+        "share": 0.071957
+      },
+      {
+        "id": "F05",
+        "region": "South",
+        "prob": 0.118,
+        "supplier_count": 3,
+        "exposure": 371965,
+        "share": 0.056665
+      },
+      {
+        "id": "F06",
+        "region": "North",
+        "prob": 0.089,
+        "supplier_count": 1,
+        "exposure": 319767,
+        "share": 0.048713
+      },
+      {
+        "id": "F11",
+        "region": "South",
+        "prob": 0.057,
+        "supplier_count": 1,
+        "exposure": 313575,
+        "share": 0.04777
+      }
+    ]
+  },
+  "simulation": {
+    "draws": 4000,
+    "seed": 91,
+    "multiplier": 1.0,
+    "total": 6564294,
+    "theoretical_mean": 1027864,
+    "graph": {
+      "mean": 1032082,
+      "p90": 2797780,
+      "p95": 3270124,
+      "p99": 4191816,
+      "prob_over_25pct": 0.2525,
+      "stddev": 1142675
+    },
+    "independent": {
+      "mean": 1037160,
+      "p90": 1771694,
+      "p95": 1996411,
+      "p99": 2493034,
+      "prob_over_25pct": 0.13675,
+      "stddev": 548449
+    }
+  }
+}
